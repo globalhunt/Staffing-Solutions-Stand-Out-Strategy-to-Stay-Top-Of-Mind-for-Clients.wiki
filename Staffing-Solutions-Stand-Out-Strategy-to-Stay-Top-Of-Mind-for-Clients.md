@@ -26,6 +26,6 @@ Yes, this is the thing you may already be doing so far, but not purposely focusi
 
 At all levels of the organization people, process and resources should work concomitantly in **building a successful relationship strategy**. And most importantly, your firm should have clear insights on implementing effortless relationship building with clients.
 
-To extract the monetary benefits with this strategy, it is important that you constantly 1. 1. **care for client’s expectations being met.** Align your business according to the requirements of the customers at every level, is the clear path to get regular business.
+To extract the monetary benefits with this strategy, it is important that you constantly care for client’s expectations being met. Align your business according to the requirements of the customers at every level, is the clear path to get regular business.
 
 As a service provider, your [staffing solutions](https://www.globalhunt.in/contact-us.html) are meant to match client expectations. Therefore, this kind of relationship building strategy is so successful even in the most competitive segments of business.
